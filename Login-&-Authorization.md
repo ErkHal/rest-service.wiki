@@ -2,6 +2,8 @@
 
 `POST {BASE-URL}/api/login`
 
+Permission: -
+
 ### Headers
 
 `'Content-Type = 'application/x-www-form-urlencoded'`
