@@ -1,4 +1,4 @@
-## Login
+# Login
 
 `POST {BASE-URL}/api/login`
 
