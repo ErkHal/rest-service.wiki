@@ -1,4 +1,4 @@
-# Login
+# Request list of media
 
 `GET {BASE-URL}/api/images`
 
